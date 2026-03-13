@@ -1,0 +1,24 @@
+[
+  {
+    "_id": 1,
+    "nombre_empresa": "Distribuidora Tech",
+    "contacto": "Juan Pérez",
+    "telefono": "3004567890",
+    "email": "ventas@distribuidoratech.com",
+    "direccion": {
+      "ciudad": "Bogotá",
+      "pais": "Colombia"
+    }
+  },
+  {
+    "_id": 2,
+    "nombre_empresa": "ElectroDistribuciones",
+    "contacto": "Marta Gómez",
+    "telefono": "3117894561",
+    "email": "contacto@electrodist.com",
+    "direccion": {
+      "ciudad": "Popayán",
+      "pais": "Colombia"
+    }
+  }
+]

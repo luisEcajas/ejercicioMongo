@@ -1,0 +1,50 @@
+[
+  {
+    "_id": 5001,
+    "cliente": {
+      "id_cliente": 1,
+      "nombre": "Carlos Ramirez"
+    },
+    "fecha_pedido": "2026-03-12",
+    "estado": "En proceso",
+    "productos": [
+      {
+        "id_producto": 101,
+        "nombre": "Mouse Gamer",
+        "cantidad": 2,
+        "precio_unitario": 75000
+      },
+      {
+        "id_producto": 102,
+        "nombre": "Teclado Mecánico",
+        "cantidad": 1,
+        "precio_unitario": 120000
+      }
+    ],
+    "total": 270000
+  },
+  {
+    "_id": 5002,
+    "cliente": {
+      "id_cliente": 2,
+      "nombre": "Beatriz Elena Hoyos"
+    },
+    "fecha_pedido": "2026-03-13",
+    "estado": "Completado",
+    "productos": [
+      {
+        "id_producto": 103,
+        "nombre": "Audifonos Bluetooth",
+        "cantidad": 1,
+        "precio_unitario": 95000
+      },
+      {
+        "id_producto": 101,
+        "nombre": "Mouse Gamer",
+        "cantidad": 1,
+        "precio_unitario": 75000
+      }
+    ],
+    "total": 170000
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "_id": 1,
+    "nombre": "Carlos",
+    "apellido": "Ramirez",
+    "edad": 31,
+    "email": "carlos@email.com",
+    "telefono": "3124567890",
+    "direccion": {
+      "ciudad": "Bogotá",
+      "barrio": "Suba",
+      "calle": "Calle 120 #45-20"
+    },
+    "fecha_registro": "2026-03-10"
+  },
+  {
+    "_id": 2,
+    "nombre": "Beatriz Elena",
+    "apellido": "Hoyos",
+    "edad": 28,
+    "email": "beatriz.hoyos@email.com",
+    "telefono": "3159876543",
+    "direccion": {
+      "ciudad": "Popayán",
+      "barrio": "Centro",
+      "calle": "Carrera 9 #3-15"
+    },
+    "fecha_registro": "2026-03-11"
+  }
+]

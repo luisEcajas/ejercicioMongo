@@ -1,0 +1,35 @@
+[
+  {
+    "_id": 101,
+    "nombre": "Mouse Gamer",
+    "categoria": "Accesorios",
+    "precio": 75000,
+    "stock": 50,
+    "proveedor": {
+      "id_proveedor": 1,
+      "nombre": "Distribuidora Tech"
+    }
+  },
+  {
+    "_id": 103,
+    "nombre": "Audifonos Bluetooth",
+    "categoria": "Audio",
+    "precio": 95000,
+    "stock": 40,
+    "proveedor": {
+      "id_proveedor": 1,
+      "nombre": "Distribuidora Tech"
+    }
+  },
+  {
+    "_id": 102,
+    "nombre": "Teclado Mecánico",
+    "categoria": "Accesorios",
+    "precio": 120000,
+    "stock": 30,
+    "proveedor": {
+      "id_proveedor": 2,
+      "nombre": "ElectroDistribuciones"
+    }
+  }
+]
